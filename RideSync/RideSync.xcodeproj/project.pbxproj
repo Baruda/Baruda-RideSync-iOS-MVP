@@ -1,0 +1,588 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		BD10DE042E9C0241006BD01C /* RideSyncApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD10DE032E9C0241006BD01C /* RideSyncApp.swift */; };
+		BD10DE062E9C0241006BD01C /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD10DE052E9C0241006BD01C /* ContentView.swift */; };
+		BD10DE082E9C0243006BD01C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BD10DE072E9C0243006BD01C /* Assets.xcassets */; };
+		BD10DE0B2E9C0243006BD01C /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BD10DE0A2E9C0243006BD01C /* Preview Assets.xcassets */; };
+		BD10DE152E9C0243006BD01C /* RideSyncTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD10DE142E9C0243006BD01C /* RideSyncTests.swift */; };
+		BD10DE1F2E9C0243006BD01C /* RideSyncUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD10DE1E2E9C0243006BD01C /* RideSyncUITests.swift */; };
+		BD10DE212E9C0243006BD01C /* RideSyncUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD10DE202E9C0243006BD01C /* RideSyncUITestsLaunchTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		BD10DE112E9C0243006BD01C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BD10DDF82E9C0241006BD01C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BD10DDFF2E9C0241006BD01C;
+			remoteInfo = RideSync;
+		};
+		BD10DE1B2E9C0243006BD01C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BD10DDF82E9C0241006BD01C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BD10DDFF2E9C0241006BD01C;
+			remoteInfo = RideSync;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		BD10DE002E9C0241006BD01C /* RideSync.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RideSync.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BD10DE032E9C0241006BD01C /* RideSyncApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RideSyncApp.swift; sourceTree = "<group>"; };
+		BD10DE052E9C0241006BD01C /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		BD10DE072E9C0243006BD01C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BD10DE0A2E9C0243006BD01C /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		BD10DE102E9C0243006BD01C /* RideSyncTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RideSyncTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		BD10DE142E9C0243006BD01C /* RideSyncTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RideSyncTests.swift; sourceTree = "<group>"; };
+		BD10DE1A2E9C0243006BD01C /* RideSyncUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RideSyncUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		BD10DE1E2E9C0243006BD01C /* RideSyncUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RideSyncUITests.swift; sourceTree = "<group>"; };
+		BD10DE202E9C0243006BD01C /* RideSyncUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RideSyncUITestsLaunchTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		BD10DDFD2E9C0241006BD01C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BD10DE0D2E9C0243006BD01C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BD10DE172E9C0243006BD01C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		BD10DDF72E9C0241006BD01C = {
+			isa = PBXGroup;
+			children = (
+				BD10DE022E9C0241006BD01C /* RideSync */,
+				BD10DE132E9C0243006BD01C /* RideSyncTests */,
+				BD10DE1D2E9C0243006BD01C /* RideSyncUITests */,
+				BD10DE012E9C0241006BD01C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		BD10DE012E9C0241006BD01C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BD10DE002E9C0241006BD01C /* RideSync.app */,
+				BD10DE102E9C0243006BD01C /* RideSyncTests.xctest */,
+				BD10DE1A2E9C0243006BD01C /* RideSyncUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BD10DE022E9C0241006BD01C /* RideSync */ = {
+			isa = PBXGroup;
+			children = (
+				BD10DE032E9C0241006BD01C /* RideSyncApp.swift */,
+				BD10DE052E9C0241006BD01C /* ContentView.swift */,
+				BD10DE072E9C0243006BD01C /* Assets.xcassets */,
+				BD10DE092E9C0243006BD01C /* Preview Content */,
+			);
+			path = RideSync;
+			sourceTree = "<group>";
+		};
+		BD10DE092E9C0243006BD01C /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				BD10DE0A2E9C0243006BD01C /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		BD10DE132E9C0243006BD01C /* RideSyncTests */ = {
+			isa = PBXGroup;
+			children = (
+				BD10DE142E9C0243006BD01C /* RideSyncTests.swift */,
+			);
+			path = RideSyncTests;
+			sourceTree = "<group>";
+		};
+		BD10DE1D2E9C0243006BD01C /* RideSyncUITests */ = {
+			isa = PBXGroup;
+			children = (
+				BD10DE1E2E9C0243006BD01C /* RideSyncUITests.swift */,
+				BD10DE202E9C0243006BD01C /* RideSyncUITestsLaunchTests.swift */,
+			);
+			path = RideSyncUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		BD10DDFF2E9C0241006BD01C /* RideSync */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BD10DE242E9C0244006BD01C /* Build configuration list for PBXNativeTarget "RideSync" */;
+			buildPhases = (
+				BD10DDFC2E9C0241006BD01C /* Sources */,
+				BD10DDFD2E9C0241006BD01C /* Frameworks */,
+				BD10DDFE2E9C0241006BD01C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = RideSync;
+			productName = RideSync;
+			productReference = BD10DE002E9C0241006BD01C /* RideSync.app */;
+			productType = "com.apple.product-type.application";
+		};
+		BD10DE0F2E9C0243006BD01C /* RideSyncTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BD10DE272E9C0244006BD01C /* Build configuration list for PBXNativeTarget "RideSyncTests" */;
+			buildPhases = (
+				BD10DE0C2E9C0243006BD01C /* Sources */,
+				BD10DE0D2E9C0243006BD01C /* Frameworks */,
+				BD10DE0E2E9C0243006BD01C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BD10DE122E9C0243006BD01C /* PBXTargetDependency */,
+			);
+			name = RideSyncTests;
+			productName = RideSyncTests;
+			productReference = BD10DE102E9C0243006BD01C /* RideSyncTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		BD10DE192E9C0243006BD01C /* RideSyncUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BD10DE2A2E9C0244006BD01C /* Build configuration list for PBXNativeTarget "RideSyncUITests" */;
+			buildPhases = (
+				BD10DE162E9C0243006BD01C /* Sources */,
+				BD10DE172E9C0243006BD01C /* Frameworks */,
+				BD10DE182E9C0243006BD01C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BD10DE1C2E9C0243006BD01C /* PBXTargetDependency */,
+			);
+			name = RideSyncUITests;
+			productName = RideSyncUITests;
+			productReference = BD10DE1A2E9C0243006BD01C /* RideSyncUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BD10DDF82E9C0241006BD01C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1430;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					BD10DDFF2E9C0241006BD01C = {
+						CreatedOnToolsVersion = 14.3.1;
+					};
+					BD10DE0F2E9C0243006BD01C = {
+						CreatedOnToolsVersion = 14.3.1;
+						TestTargetID = BD10DDFF2E9C0241006BD01C;
+					};
+					BD10DE192E9C0243006BD01C = {
+						CreatedOnToolsVersion = 14.3.1;
+						TestTargetID = BD10DDFF2E9C0241006BD01C;
+					};
+				};
+			};
+			buildConfigurationList = BD10DDFB2E9C0241006BD01C /* Build configuration list for PBXProject "RideSync" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = BD10DDF72E9C0241006BD01C;
+			productRefGroup = BD10DE012E9C0241006BD01C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BD10DDFF2E9C0241006BD01C /* RideSync */,
+				BD10DE0F2E9C0243006BD01C /* RideSyncTests */,
+				BD10DE192E9C0243006BD01C /* RideSyncUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		BD10DDFE2E9C0241006BD01C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BD10DE0B2E9C0243006BD01C /* Preview Assets.xcassets in Resources */,
+				BD10DE082E9C0243006BD01C /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BD10DE0E2E9C0243006BD01C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BD10DE182E9C0243006BD01C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		BD10DDFC2E9C0241006BD01C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BD10DE062E9C0241006BD01C /* ContentView.swift in Sources */,
+				BD10DE042E9C0241006BD01C /* RideSyncApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BD10DE0C2E9C0243006BD01C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BD10DE152E9C0243006BD01C /* RideSyncTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BD10DE162E9C0243006BD01C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BD10DE212E9C0243006BD01C /* RideSyncUITestsLaunchTests.swift in Sources */,
+				BD10DE1F2E9C0243006BD01C /* RideSyncUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		BD10DE122E9C0243006BD01C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BD10DDFF2E9C0241006BD01C /* RideSync */;
+			targetProxy = BD10DE112E9C0243006BD01C /* PBXContainerItemProxy */;
+		};
+		BD10DE1C2E9C0243006BD01C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BD10DDFF2E9C0241006BD01C /* RideSync */;
+			targetProxy = BD10DE1B2E9C0243006BD01C /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		BD10DE222E9C0243006BD01C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		BD10DE232E9C0243006BD01C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		BD10DE252E9C0244006BD01C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"RideSync/Preview Content\"";
+				DEVELOPMENT_TEAM = 59CRMXD5GK;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.francisibok.RideSync;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BD10DE262E9C0244006BD01C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"RideSync/Preview Content\"";
+				DEVELOPMENT_TEAM = 59CRMXD5GK;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.francisibok.RideSync;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		BD10DE282E9C0244006BD01C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 59CRMXD5GK;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.francisibok.RideSyncTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RideSync.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/RideSync";
+			};
+			name = Debug;
+		};
+		BD10DE292E9C0244006BD01C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 59CRMXD5GK;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.francisibok.RideSyncTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RideSync.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/RideSync";
+			};
+			name = Release;
+		};
+		BD10DE2B2E9C0244006BD01C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 59CRMXD5GK;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.francisibok.RideSyncUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = RideSync;
+			};
+			name = Debug;
+		};
+		BD10DE2C2E9C0244006BD01C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 59CRMXD5GK;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.francisibok.RideSyncUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = RideSync;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		BD10DDFB2E9C0241006BD01C /* Build configuration list for PBXProject "RideSync" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BD10DE222E9C0243006BD01C /* Debug */,
+				BD10DE232E9C0243006BD01C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BD10DE242E9C0244006BD01C /* Build configuration list for PBXNativeTarget "RideSync" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BD10DE252E9C0244006BD01C /* Debug */,
+				BD10DE262E9C0244006BD01C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BD10DE272E9C0244006BD01C /* Build configuration list for PBXNativeTarget "RideSyncTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BD10DE282E9C0244006BD01C /* Debug */,
+				BD10DE292E9C0244006BD01C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BD10DE2A2E9C0244006BD01C /* Build configuration list for PBXNativeTarget "RideSyncUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BD10DE2B2E9C0244006BD01C /* Debug */,
+				BD10DE2C2E9C0244006BD01C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BD10DDF82E9C0241006BD01C /* Project object */;
+}
